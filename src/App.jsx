@@ -6,9 +6,18 @@ import Content from "./components/Content";
 function App() {
   return (
     <>
-      <Header />
-      <Content/>
-      <Footer />
+      <Header 
+        navlist={["Inicio" , "Servicios" , "Nosotros" , "Contactanos"]}
+      />
+      <Content />
+      <Footer
+        titulo="Moventi"
+        redes={[
+          { nombre: "Instagram", link: "#" },
+          { nombre: "Facebook", link: "#" },
+        ]}
+        servicios={["Inicio", "Servicios", "Contactanos"]}
+      />
     </>
   );
 }
